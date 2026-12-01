@@ -3,10 +3,17 @@
   --font-oswald: "Oswald", sans-serif;
   --spacing-myContainer: 1320px;
 }
-.font-oswald{
-  font-family: var(--font-oswald);
+.inter{
+  font-family: "Inter", sans-serif;
 }
 
-.barlow-condensed{
-  font-family: "Barlow Condensed", sans-serif;
+.space-grotesk{
+  font-family: "Space Grotesk", sans-serif;
 }
+.jetBrains-mono{
+  font-family: "JetBrains Mono", monospace;
+}
+
+
+
+
